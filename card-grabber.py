@@ -5,7 +5,7 @@ import random
 
 ## Card Loading Functions ##
 def load_cardset() -> list:
-    with gzip.open("data/oracle-cards-20261213220200.jsonl.gz") as datafile:
+    with gzip.open("data/oracle-cards-20261214100159.jsonl.gz") as datafile:
         full_data = [json.loads(line) for line in datafile]
     return full_data
 
